@@ -1,0 +1,6 @@
+transaction_id,user_id,merchant_id,amount,risk_score,decision,reason,timestamp
+TXN_TEST_1,user_1,merchant_1,5000,0.5372552871704102,MONITOR,Suspicious transaction,2026-03-30 15:06:22.420633
+TXN_TEST_2,michelle89,8bdff36c-efba-4260-a801-8bd36f0f2eb0,5000,0.9783194661140442,BLOCK,High fraud probability,2026-03-30 15:09:11.976079
+TXN_TEST_2,michelle89,8bdff36c-efba-4260-a801-8bd36f0f2eb0,5000,0.9783194661140442,BLOCK,High fraud probability,2026-03-30 15:13:45.428593
+TXN_API_1,michelle89,8bdff36c-efba-4260-a801-8bd36f0f2eb0,5000,0.9783194661140442,BLOCK,"User linked to multiple past transactions, Merchant associated with many transactions, Device reused across transactions, Unusual device detected, Unusual IP detected, Unusual location detected, Unusual transaction amount, High transaction velocity, Previous failed transactions, Multiple OTP requests",2026-03-30 15:34:18.397379
+TXN_TEST_2,michelle89,8bdff36c-efba-4260-a801-8bd36f0f2eb0,5000,0.9783194661140442,BLOCK,"User linked to multiple past transactions, Merchant associated with many transactions, Device reused across transactions, Unusual device detected, Unusual IP detected, Unusual location detected, Unusual transaction amount, High transaction velocity, Previous failed transactions, Multiple OTP requests",2026-03-30 19:47:06.224025

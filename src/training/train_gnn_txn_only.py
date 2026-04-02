@@ -231,3 +231,16 @@ for i in range(20):
 torch.save(model.state_dict(), "data/graph/gnn_fraud_model.pth")
 
 print("\nModel saved successfully.")
+# =====================================
+# SAVE SCALER (IMPORTANT FOR INFERENCE)
+# =====================================
+
+import pickle
+
+mean = data.x.mean(0)
+std = data.x.std(0)
+
+with open("data/graph/scaler.pkl", "wb") as f:
+    pickle.dump((mean, std), f)
+
+print("Scaler saved successfully.")
